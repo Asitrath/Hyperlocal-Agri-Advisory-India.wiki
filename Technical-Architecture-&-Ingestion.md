@@ -10,11 +10,11 @@
 
 To solve the "Loss of Context" problem in RAG, we implemented two specific features:
 
-    1. The Context Prefix: Every text chunk is modified before embedding:
+  1. The Context Prefix: Every text chunk is modified before embedding:
 
         [State: Bihar | District: Araria] ...text from page 45...
         This ensures that if a user asks about "Araria," the vector store finds chunks from that district even if the word "Araria" isn't in that specific sentence.
 
-    2. Recursive Chunking: We use a CHUNK_SIZE of 1500 with a 300-character overlap.
+  2. Recursive Chunking: We use a CHUNK_SIZE of 1500 with a 300-character overlap.
 
         Rationale: Agricultural plans use large tables to compare "Normal Crop" vs "Change in Crop." A standard 500-token chunk would split these tables, making the advice nonsensical.
