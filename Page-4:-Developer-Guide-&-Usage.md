@@ -42,3 +42,32 @@ Use the `--query-only` flag to test the retrieval without re-processing the PDFs
     _Bihar:_ --query "Delayed monsoon rice varieties in Patna"
 
     _General:_ --query "How to manage whitefly in vegetables"
+
+### 4.4 Troubleshooting
+
+**ModuleNotFoundError:** Ensure you have activated the `venv` and run `pip install -r requirements.txt`.
+
+**PDF Load Errors:** Some government PDFs are corrupt or scanned images. These will be skipped by the pipeline and logged as `failed` in the console output.
+
+**ChromaDB Errors:** If the database becomes corrupted, delete the `./chroma_db/` folder and run `python ingest_pdfs.py` again.
+
+### 4.5 System Requirements (LLM Backend)
+
+ [!IMPORTANT]
+ This project uses Ollama to run the Mistral LLM locally. This ensures your data stays private and the system works without expensive API keys.
+
+**Prerequisites:**
+
+1. **Install Ollama:** Download and install for your OS from [ollama.com](https://ollama.com/).
+
+1. **Download the Model:** Once installed, open your terminal and run:
+
+    `ollama pull mistral`
+
+3. **Start the Service:** Ensure the Ollama service is running in the background. By default, it listens at http://localhost:11434.
+
+**Hardware Recommendations:**
+
+* **RAM:** Minimum 8GB (16GB recommended for smooth inference).
+
+* **GPU:** Optional but recommended. The system defaults to CPU, but Ollama will automatically use an NVIDIA or Apple Silicon GPU if available to speed up response times.
