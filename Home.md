@@ -1,4 +1,4 @@
-# Page1: Project Overview & Vision
+# Page 1: Project Overview & Vision
 Mission: To provide hyper-local, climate-resilient agricultural advice to Indian farmers by digitizing and querying ICAR-CRIDA contingency plans.
 
 Problem Statement: Agricultural advice is often too general. Farmers need specific "if-then" strategies based on their exact district's soil, rainfall, and current weather aberrations.
