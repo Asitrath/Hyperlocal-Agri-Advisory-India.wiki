@@ -42,4 +42,4 @@ In Interactive Mode, users can control weather awareness using the following com
 
 Maintenance Note
 
-When adding new states to the project, the DISTRICT_COORDS dictionary in weather.py must be updated with the Latitude and Longitude of the new district headquarters to maintain functionality.
+When adding new states to the project, the `DISTRICT_COORDS` dictionary in `weather.py` must be updated with the Latitude and Longitude of the new district headquarters to maintain functionality.
