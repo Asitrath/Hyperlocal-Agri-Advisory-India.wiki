@@ -15,6 +15,8 @@ To ensure a clean and reproducible development environment, follow these steps:
 
 * Install dependencies: `pip install -r requirements.txt.`
 
+****Note on Data Persistence:**** The chroma_db/ directory is excluded from version control to keep the repository lightweight. New contributors must run python ingest_pdfs.py after downloading the source PDFs to generate their own local vector store.
+
 ### 4.2 Running the Pipeline
 The system follows a two-stage process: Acquisition and Vectorization.
 
