@@ -71,3 +71,15 @@ Use the `--query-only` flag to test the retrieval without re-processing the PDFs
 * **RAM:** Minimum 8GB (16GB recommended for smooth inference).
 
 * **GPU:** Optional but recommended. The system defaults to CPU, but Ollama will automatically use an NVIDIA or Apple Silicon GPU if available to speed up response times.
+
+### 4.6 Offline RAG & Legacy Support
+
+As of version 0.4.0, the primary query pipeline includes real-time weather integration. For environments with limited or no internet connectivity, a static version is maintained.
+
+* **Script:** `query_rag_v1_static.py`
+
+* **Use Case:** Use this script for Offline RAG operations where the Open-Meteo API cannot be reached.
+
+* **Functionality:** This version performs standard retrieval from the local ChromaDB without attempting to fetch live weather data.
+
+* **Limitation:** Advice will be based solely on historical ICAR-CRIDA documents and will not reflect current environmental conditions.
