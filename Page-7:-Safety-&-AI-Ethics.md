@@ -34,3 +34,8 @@ To ensure the safety of the output, the following technical configurations are e
 * **Contextual Prefixing:** Every chunk is tagged with its State and District to prevent the model from confusing recommendations between diverse climatic zones.
 
 * **Mandatory Refusal:** The system is programmed to refuse answering questions unrelated to Indian agriculture.
+
+### 7.5 Interface-Specific Safety (Telegram)
+* **Refusal Messaging:** The bot is programmed to provide a specific refusal message when queries fall outside the indexed states (Bihar, Odisha, Maharashtra, Rajasthan, Andhra Pradesh).
+* **Conciseness vs. Completeness:** By limiting responses to 300 words, we prioritize actionable advice over exhaustive detail to prevent user fatigue and information overload.
+* **User Privacy:** Queries and User IDs are logged for debugging purposes; however, no personal identifying information is stored within the vector database.
