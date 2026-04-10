@@ -85,3 +85,13 @@ As of version 0.4.0, the primary query pipeline includes real-time weather integ
 * **Functionality:** This version performs standard retrieval from the local ChromaDB without attempting to fetch live weather data.
 
 * **Limitation:** Advice will be based solely on historical ICAR-CRIDA documents and will not reflect current environmental conditions.
+
+### 4.7 Automated Evaluation & Testing
+To maintain high accuracy in agricultural advisories, the system includes an automated evaluation suite.
+
+**Running the Test Suite**
+
+
+Before submitting a Pull Request, developers should run the regression tests:
+```bash
+python run_evaluations.py
