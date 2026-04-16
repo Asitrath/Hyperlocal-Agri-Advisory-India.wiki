@@ -24,3 +24,14 @@ As documented in the `translator.py` module, we maintain technical accuracy duri
 The module provides an instant snapshot of project health:
 * **Satisfaction Rate**: Calculated as `Positive / (Positive + Negative)`.
 * **Language Popularity**: Tracks which regional languages are most used to prioritize future PDF ingestion for those states.
+
+### 14.6 Automated Performance Auditing
+Beyond tracking raw sentiment, we utilize `analyze_feedback.py` to perform deep-dive audits of the system's performance.
+
+**Key Diagnostic Metrics:**
+* **Satisfaction by Language**: Monitors if certain regional translations (e.g., Odia) result in higher negative feedback due to script corruption.
+* **Refusal Rate**: Tracks the percentage of queries where the RAG threshold triggers a "not in database" response, signaling the need for more PDF ingestion.
+* **Keyword Trends**: Aggregates farmer queries to identify emerging agricultural crises (e.g., a sudden spike in "worm" or "hail" mentions).
+
+**Strategic Recommendation Engine:**
+The script includes a heuristic recommendation system that suggests optimizations like prompt tuning, model swapping, or knowledge base expansion based on real-world failure patterns.
